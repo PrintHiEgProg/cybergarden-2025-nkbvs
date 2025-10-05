@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Исправление ошибки 113 - Полное руководство</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .error-code {
+            background-color: #ff4757;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 15px 0;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h2 {
+            color: #2d3436;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f1f2f6;
+        }
+        
+        .step {
+            counter-increment: step-counter;
+            margin-bottom: 25px;
+            padding-left: 60px;
+            position: relative;
+        }
+        
+        .step:before {
+            content: counter(step-counter);
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: bold;
+        }
+        
+        .warning {
+            background-color: #fff9e6;
+            border-left: 4px solid #ffa502;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .solution {
+            background-color: #e8f7ef;
+            border-left: 4px solid #2ed573;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .code-block {
+            background-color: #2d3436;
+            color: #dfe6e9;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #636e72;
+            font-size: 0.9rem;
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #2d3436;
+            cursor: pointer;
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f2f6;
+        }
+        
+        .faq-answer {
+            padding: 10px 0;
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .step {
+                padding-left: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Исправление ошибки 113</h1>
+            <p class="subtitle">Полное руководство по устранению проблемы</p>
+            <div class="error-code">Код ошибки: 113</div>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="card">
+            <h2>Описание проблемы</h2>
+            <p>Ошибка 113 обычно возникает при проблемах с подключением к сети, конфликтах программного обеспечения или повреждении системных файлов. Эта ошибка может проявляться в различных приложениях и системах, препятствуя их нормальной работе.</p>
+            
+            <div class="warning">
+                <strong>Важно:</strong> Перед выполнением следующих шагов убедитесь, что у вас есть права администратора на устройстве и сделана резервная копия важных данных.
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>Пошаговая инструкция по исправлению</h2>
+            
+            <div class="step">
+                <h3>Проверка подключения к сети</h3>
+                <p>Убедитесь, что ваше интернет-соединение стабильно. Перезагрузите маршрутизатор и проверьте, решена ли проблема.</p>
+                <div class="solution">
+                    <strong>Решение:</strong> Если проблема в сети, попробуйте подключиться к другой сети Wi-Fi или используйте проводное соединение.
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3>Перезапуск проблемного приложения</h3>
+                <p>Полностью закройте приложение, в котором возникает ошибка, и перезапустите его. На компьютере используйте Диспетчер задач для принудительного закрытия.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Обновление программного обеспечения</h3>
+                <p>Убедитесь, что ваша операционная система и проблемное приложение обновлены до последней версии.</p>
+                <div class="code-block">
+                    # Для Windows: <br>
+                    Нажмите Пуск → Настройки → Обновление и безопасность → Проверить наличие обновлений
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3>Проверка на конфликтующие программы</h3>
+                <p>Некоторые программы, особенно антивирусы и брандмауэры, могут блокировать соединение. Временно отключите их для проверки.</p>
+                <div class="warning">
+                    <strong>Внимание:</strong> Не забудьте включить защиту обратно после проверки!
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3>Сброс сетевых настроек</h3>
+                <p>Если ошибка связана с сетевым подключением, сбросьте настройки сети:</p>
+                <div class="code-block">
+                    # В командной строке (от имени администратора): <br>
+                    ipconfig /release <br>
+                    ipconfig /renew <br>
+                    ipconfig /flushdns
+                </div>
+            </div>
+            
+            <div class="step">
+                <h3>Переустановка проблемного приложения</h3>
+                <p>Если предыдущие шаги не помогли, полностью удалите и переустановите приложение, в котором возникает ошибка.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>Дополнительные решения</h2>
+            <p>Если стандартные методы не помогли, попробуйте эти расширенные решения:</p>
+            
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Восстановление системных файлов с помощью SFC (System File Checker)</li>
+                <li>Проверка целостности реестра</li>
+                <li>Обновление сетевых драйверов</li>
+                <li>Временное отключение брандмауэра Windows</li>
+            </ul>
+            
+            <div class="code-block">
+                # Запуск проверки системных файлов: <br>
+                sfc /scannow
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>Часто задаваемые вопросы</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Ошибка 113 возникает только в одном приложении. Что делать?</div>
+                <div class="faq-answer">
+                    <p>Скорее всего, проблема связана именно с этим приложением. Попробуйте переустановить его, проверить настройки или обратиться в службу поддержки разработчика.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Ошибка появляется после недавнего обновления системы</div>
+                <div class="faq-answer">
+                    <p>Попробуйте откатить систему до точки восстановления, созданной до обновления. Также проверьте, нет ли конфликта с драйверами оборудования.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Все решения перепробованы, но ошибка остается</div>
+                <div class="faq-answer">
+                    <p>В этом случае проблема может быть более сложной. Рекомендуется обратиться в службу поддержки производителя устройства или программного обеспечения, либо к профессиональному IT-специалисту.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#" class="btn">Сохранить инструкцию</a>
+            <a href="#" class="btn">Распечатать</a>
+            <a href="#" class="btn">Связаться с поддержкой</a>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Данная инструкция предоставлена в ознакомительных целях. Автор не несет ответственности за возможные последствия применения этих методов.</p>
+            <p>© 2023 IT-Help Guides. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Раскрытие/скрытие FAQ
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+        
+        // Имитация сохранения страницы
+        document.querySelectorAll('.btn')[0].addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Инструкция сохранена в вашем браузере!');
+        });
+        
+        // Имитация печати
+        document.querySelectorAll('.btn')[1].addEventListener('click', function(e) {
+            e.preventDefault();
+            window.print();
+        });
+    </script>
+</body>
+</html>
